@@ -1,0 +1,595 @@
+﻿
+============================================================
+URL: https://g05.digialm.com/ASMCandidateDashboard/downloadPDF
+============================================================
+Status: 200
+Content-Type: text/html;charset=UTF-8
+Content-Length: 1909 bytes
+Final URL: https://g05.digialm.com/ASMCandidateDashboard/downloadPDF
+
+Response body (first 1000 chars):
+----------------------------------------
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+
+
+
+<html>
+
+
+
+<head>
+
+	<!-- <meta charset="UTF-8"> -->
+
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+	<meta name="description" content="">
+
+	<meta name="keyword" content="">
+
+	<meta name="language" content="en">
+
+	<meta name="title" content="">
+
+	<meta name="charset" content="utf-8">
+
+	<meta name="robots" content="index, follow">
+
+
+
+	<title>Candidate Dashboard</title>
+
+
+
+	<link href="js/candidate_dashboard/latest_libraries/bootstrap.css" rel="stylesheet">
+
+	<link href="css/animate.css" rel="stylesheet">
+
+	<link href="css/jquery.datetimepicker.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/jquery-ui.multidatespicker.css" />
+
+	<link rel="stylesheet" href="css/dashboard.css">
+
+
+
+</head>
+
+
+
+<body>
+
+
+
+	<div class="noBatch">
+
+		<em></em>
+
+		<p>Session Expired!</p>
+
+		<p>Your Session ha
+----------------------------------------
+
+============================================================
+URL: https://g05.digialm.com/EForms/loginAction.do?subAction=ValidateUser&frameworkCall=1&formId=2000073&orgId=32386
+============================================================
+Status: 200
+Content-Type: text/html;charset=UTF-8
+Content-Length: 26803 bytes
+Final URL: https://g05.digialm.com:443//EForms/loginAction.do?subAction=ViewLoginPage&formId=2000073&orgId=32386
+
+Response body (first 1000 chars):
+----------------------------------------
+ <!DOCTYPE html> 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<html>
+
+ <head>
+
+ <!-- jQuery include : starts -->
+
+
+
+<!-- jQuery include : ends -->
+
+  
+
+  
+
+   
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+   
+
+  
+
+<link id="favicon" rel="shortcut icon" type="image/png" href="" />
+
+  
+
+  
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+
+
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+ 		
+
+
+
+ 		
+
+
+
+
+
+
+
+<link rel="stylesheet" type="text/css" href="/captchaservice/css/captchaservice.css?v=9" />
+
+		 
+
+
+
+<link rel="stylesheet" type="text/css" href="css/onlineApplicationForm/jquery.tabs.css?v=9" />
+
+		 				
+
+
+
+
+
+		<link rel="stylesheet" href="css/onlineApplicationForm/form2000073/main.css?v=9" type="text/css" />
+
+
+
+
+
+
+
+
+
+<link rel="stylesheet" type="text/css"
+
+    href="css/onlineApplicationForm/loader.css?v=9" />
+
+    
+
+<!-- cryptojs : starts -->
+
+<script type="text/javascript" src="js/onlineAppForm/crypto-js.min.js?v=9"></script>
+
+<!-- cryptojs : ends -->
+
+
+
+<!-- forge : starts -->
+
+<script ty
+----------------------------------------
+
+============================================================
+URL: https://g05.digialm.com/EForms/loginAction.do
+============================================================
+Status: 200
+Content-Type: text/html;charset=UTF-8
+Content-Length: 6382 bytes
+Final URL: https://g05.digialm.com/EForms/loginAction.do
+
+Response body (first 1000 chars):
+----------------------------------------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+
+   <head>
+
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+      <title>Message</title>
+
+     
+
+      <!-- jQuery include : starts 7 -->
+
+		<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="ISO-8859-1">
+
+<title></title>
+
+
+
+<!-- jQuery Only Version 3: 3.6.0 -->
+
+
+
+<link rel="stylesheet" type="text/css" href="/EForms/css/onlineApplicationForm/admin/jquery-ui-1.13.2-forcalendar.css" />
+
+<script language="JavaScript" type="text/javascript" src="/EForms/js/onlineAppForm/jquery-3.6.0-min.js"></script>
+
+<script language="JavaScript" type="text/javascript" src="/EForms/js/onlineAppForm/jquery-migrate-3.4.0.min.js"></script>
+
+<script language="JavaScript" type="text/javascript" src="/EForms/js/onlineAppForm/jquery-ui-1.13.2-min.js"></script>
+
+
+
+
+
+</head>
+
+<body>
+
+
+
+</
+----------------------------------------
+
+============================================================
+Trying LOGIN POST...
+============================================================
+Status: 200
+Content-Type: text/html;charset=UTF-8
+Final URL: https://g05.digialm.com:443//EForms/loginAction.do?subAction=ViewLoginPage&formId=2000073&orgId=32386
+Cookies after login: {'JSESSIONID': 'nJ0-f__f43_2wBAD3opIpWoSATTqt0ejsXwwiSFN.g148072w'}
+
+Response (first 1500 chars):
+----------------------------------------
+ <!DOCTYPE html> 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<html>
+
+ <head>
+
+ <!-- jQuery include : starts -->
+
+
+
+<!-- jQuery include : ends -->
+
+  
+
+  
+
+   
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+   
+
+  
+
+<link id="favicon" rel="shortcut icon" type="image/png" href="" />
+
+  
+
+  
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+
+
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+ 		
+
+
+
+ 		
+
+
+
+
+
+
+
+<link rel="stylesheet" type="text/css" href="/captchaservice/css/captchaservice.css?v=9" />
+
+		 
+
+
+
+<link rel="stylesheet" type="text/css" href="css/onlineApplicationForm/jquery.tabs.css?v=9" />
+
+		 				
+
+
+
+
+
+		<link rel="stylesheet" href="css/onlineApplicationForm/form2000073/main.css?v=9" type="text/css" />
+
+
+
+
+
+
+
+
+
+<link rel="stylesheet" type="text/css"
+
+    href="css/onlineApplicationForm/loader.css?v=9" />
+
+    
+
+<!-- cryptojs : starts -->
+
+<script type="text/javascript" src="js/onlineAppForm/crypto-js.min.js?v=9"></script>
+
+<!-- cryptojs : ends -->
+
+
+
+<!-- forge : starts -->
+
+<script type="text/javascript" src="js/onlineAppForm/forge.min.js?v=9"></script>
+
+<!-- forge : ends -->
+
+ 		
+
+
+
+		 <script type="text/javascript" src="js/onlineAppForm/jquery-1.11.1.min.js?v=9"></script>
+
+		 
+
+		 <script type="text/javascript" src="js/onlineAppForm/jquery-migrate-1.2.1.min.js?v=9"></script>
+
+		 
+
+		 <script type="text/javascript" src="js/onlineAppForm/jquery-ui-1.10.4.min.js?v=9"></script>
+
+		 
+
+		 <script type="text/javascript" src="js/onlineAppForm/jquery.tabs.pack.js?v=9"></script>
+
+		
+----------------------------------------
+
+
+Login might have worked! Trying download...
+Download Status: 200
+Content-Type: text/html;charset=UTF-8
+Size: 1909 bytes
+Response: 
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+
+
+
+<html>
+
+
+
+<head>
+
+	<!-- <meta charset="UTF-8"> -->
+
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+	<meta name="description" content="">
+
+	<meta name="keyword" content="">
+
+	<meta name="language" content="en">
+
+	<meta name="title" content="">
+
+	<meta name="charset" content="utf-8">
+
+	<meta name="robot
