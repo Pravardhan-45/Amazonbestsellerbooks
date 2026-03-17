@@ -1,3 +1,17 @@
 .venv/
 __pycache__/
 *.pyc
+
+# Helper scripts
+convert_to_docx.py
+convert_to_xlsx.py
+make_pdf.py
+make_pdf_reportlab.py
+download_admit_card.py
+quick_download.py
+
+# Personal / Interview prep files
+interview_prep.md
+COMPLETE_INTERVIEW_PREP.md
+Pocket_FM_Interview_Prep.pdf
+process_document.md
